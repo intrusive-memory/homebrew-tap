@@ -1,10 +1,10 @@
 class Diga < Formula
   desc "Drop-in replacement for Apple's say command using Qwen3-TTS for AI-generated speech"
   homepage "https://github.com/intrusive-memory/SwiftVoxAlta"
-  url "https://github.com/intrusive-memory/SwiftVoxAlta/releases/download/v0.15.0/diga-0.15.0-arm64-macos.tar.gz"
-  sha256 "960cc88adecbe4679da1a3b5538102d10417f98c8409077b168b6b6bc8f924fd"
+  url "https://github.com/intrusive-memory/SwiftVoxAlta/releases/download/v0.16.0/diga-0.16.0-arm64-macos.tar.gz"
+  sha256 "af8f24a08c650cf3bb1641d0aa8ba2ed02356a811f19b29e0195325539d67ea5"
   license "MIT"
-  version "0.15.0"
+  version "0.16.0"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe

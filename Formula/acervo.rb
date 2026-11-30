@@ -1,10 +1,10 @@
 class Acervo < Formula
   desc "CLI tool for downloading, verifying, and mirroring AI models to the intrusive-memory CDN"
   homepage "https://github.com/intrusive-memory/SwiftAcervo"
-  url "https://github.com/intrusive-memory/SwiftAcervo/releases/download/v0.25.0/acervo-0.25.0-arm64-macos.tar.gz"
-  sha256 "d3a67175b121f71046a32bb9b39a704bccd40e7643e67edac966acef26f5b257"
+  url "https://github.com/intrusive-memory/SwiftAcervo/releases/download/v0.26.0/acervo-0.26.0-arm64-macos.tar.gz"
+  sha256 "2a77057a843fa795f1135fe2f54da28a7a8942142f9d61216db622b1f08f5d92"
   license "MIT"
-  version "0.25.0"
+  version "0.26.0"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
