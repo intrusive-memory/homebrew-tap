@@ -1,10 +1,10 @@
 class Echada < Formula
   desc "On-device voice generation for screenplay casts"
   homepage "https://github.com/intrusive-memory/SwiftEchada"
-  url "https://github.com/intrusive-memory/SwiftEchada/releases/download/v3.4.0/echada-3.4.0-arm64-macos.tar.gz"
-  sha256 "17717db04fceede52e43f05ef80a4e4954dfc586c6c9ffec0db915517ba2f8c0"
+  url "https://github.com/intrusive-memory/SwiftEchada/releases/download/v3.5.0/echada-3.5.0-arm64-macos.tar.gz"
+  sha256 "b849e5879fd05ce4b74907fd7934e73e21ffd36ff9cda7a52e78ff7b8a833481"
   license "MIT"
-  version "3.4.0"
+  version "3.5.0"
 
   depends_on arch: :arm64
   depends_on macos: :golden_gate
