@@ -1,10 +1,10 @@
 class Vinetas < Formula
   desc "CLI for generating storyboard panels and comic art with FLUX.2 + PixArt-Sigma on Apple Silicon"
   homepage "https://github.com/intrusive-memory/SwiftVinetas"
-  url "https://github.com/intrusive-memory/SwiftVinetas/releases/download/v0.28.0/vinetas-0.28.0-arm64-macos.tar.gz"
-  sha256 "9973193617bc1a3399ce6ccc70f46d3685927f387a43ccf7b8058e432839a966"
+  url "https://github.com/intrusive-memory/SwiftVinetas/releases/download/v0.29.0/vinetas-0.29.0-arm64-macos.tar.gz"
+  sha256 "df97e516b43dfe75eca2a4dbf843f6fadd10d088289b41d9e8bcded8ca8ed74d"
   license "MIT"
-  version "0.28.0"
+  version "0.29.0"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
